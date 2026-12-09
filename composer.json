@@ -45,5 +45,8 @@
         "handle": "single-cat",
         "changelogUrl": "https://raw.githubusercontent.com/verbb/single-cat/craft-5/CHANGELOG.md",
         "class": "verbb\\singlecat\\SingleCat"
+    },
+    "config": {
+        "sort-packages": true
     }
 }
